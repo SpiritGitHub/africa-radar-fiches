@@ -182,8 +182,9 @@ dialog::backdrop { background: rgba(5, 10, 15, .55); }
 }
 .summary-list button[aria-current="true"] { background: var(--chip); }
 .summary-list .sq { width: 30px; height: 30px; border-radius: 8px; display: grid; place-content: center; font-weight: 800; font-size: .85rem; color: #fff; background: linear-gradient(135deg, var(--deep), var(--light)); box-shadow: inset 0 0 0 2px var(--accent); }
-.summary-list .ttl { font-weight: 650; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-.summary-list .ttl small { display: block; font-weight: 500; color: var(--muted); font-size: .78rem; }
+.summary-list .ttl { display: flex; flex-direction: column; min-width: 0; }
+.summary-list .name { font-weight: 650; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.summary-list .ttl small { font-weight: 500; color: var(--muted); font-size: .78rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .summary-list .sc { font-weight: 800; font-variant-numeric: tabular-nums; }
 
 :focus-visible { outline: 3px solid var(--official); outline-offset: 2px; }

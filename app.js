@@ -249,8 +249,8 @@
       const choose = el("button", familyClass(item.f));
       choose.type = "button";
       if (i === index) choose.setAttribute("aria-current", "true");
-      const title = el("span", "ttl", item.t);
-      title.append(el("small", "", [item.k, item.d && item.d[0]].filter(Boolean).join(" · ")));
+      const title = el("span", "ttl");
+      title.append(el("span", "name", item.t), el("small", "", [item.k, item.d && item.d[0]].filter(Boolean).join(" · ")));
       choose.append(el("span", "sq", (data.from || 1) + i), title, el("span", "sc", item.s ?? "–"));
       choose.addEventListener("click", () => {
         $("summary").close();
