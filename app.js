@@ -230,7 +230,7 @@
     const node = card(items[index], number);
     if (direction) node.classList.add(direction > 0 ? "enter-next" : "enter-prev");
     const hint = el("p", "hint",
-      `🔖 Enregistrer · ⏰ Me rappeler · 🙈 Masquer : boutons « ${number} » sous le bilan, dans Telegram.`);
+      `🔖 Enregistrer · ⏰ Me rappeler · 🙈 Masquer : boutons « ${number} » sous le message « Voir les fiches », dans Telegram.`);
     $("view").replaceChildren(node, hint);
     $("count").textContent = `${number} / ${data.total || items.length}`;
     $("count").setAttribute("aria-label", `Fiche ${number} sur ${data.total || items.length}, ouvrir le sommaire`);
